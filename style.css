@@ -1,3 +1,4 @@
+.verify { display: none; }
 :root {
   --bg: #f6f7f5;
   --surface: #ffffff;

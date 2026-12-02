@@ -61,28 +61,6 @@
           </div>
           <a class="btn primary" id="apkLink" href="#" rel="noopener">Завантажити з MEGA</a>
         </div>
-        <label class="hash-label" for="hash">SHA-256</label>
-        <div class="hash-row">
-          <code id="hash">—</code>
-          <button class="btn ghost" id="copyBtn" type="button">Копіювати</button>
-        </div>
-
-        <div class="verify" id="dropZone">
-          <input type="file" id="fileInput" accept=".apk" hidden>
-          <p><b>Перевірити файл.</b> Перетягніть сюди завантажений APK або
-            <button class="link" id="pickBtn" type="button">оберіть його</button>. Файл не залишає ваш пристрій.</p>
-          <p class="verify-result" id="verifyResult" aria-live="polite"></p>
-        </div>
-
-        <p class="meta prev" id="prevRow" hidden>Попередня версія (для відкату): <a id="prevLink" rel="noopener" target="_blank"></a>
-          <br>SHA-256: <code id="prevHash"></code></p>
-
-        <details class="howto">
-          <summary>Як перевірити в терміналі</summary>
-          <pre><code>sha256sum <span id="fileName">SumyPoruch.apk</span>        # Linux
-shasum -a 256 SumyPoruch.apk   # macOS
-certutil -hashfile SumyPoruch.apk SHA256   # Windows</code></pre>
-        </details>
       </div>
     </section>
 

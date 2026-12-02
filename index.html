@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Суми Поруч</title>
+  <meta name="description" content="Неофіційний міський застосунок для Сум: тривоги, укриття, транспорт, відключення світла.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-row">
+      <a class="brand" href="#"><img src="favicon.svg" alt="" width="32" height="32"> Суми Поруч</a>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Змінити тему">◐</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Місто поруч —<br>навіть без мережі</h1>
+          <p class="lead">Неофіційний застосунок для Сум: повітряна тривога по районах, укриття на мапі,
+            громадський транспорт онлайн, графіки відключень світла й газу.</p>
+          <div class="cta">
+            <a class="btn primary" id="downloadBtn" href="#download">Завантажити APK</a>
+            <span class="meta" id="heroMeta">Android 10+</span>
+          </div>
+        </div>
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="card alert"><span class="dot"></span> Сумський район<b>Відбій тривоги</b></div>
+            <div class="card"><small>Тролейбус 2</small><b>через 4 хв</b></div>
+            <div class="card"><small>Світло, черга 3.1</small><b>до 18:00</b></div>
+            <div class="card"><small>Найближче укриття</small><b>230 м</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap features">
+      <h2>Що всередині</h2>
+      <div class="grid">
+        <article><h3>🚨 Тривога</h3><p>Статус по районах області, типи загроз, сповіщення «тривога / відбій» — як будильник або тихо.</p></article>
+        <article><h3>🛡️ Укриття</h3><p>163 укриття з мапи Сумської МВА та пункти незламності. Працює офлайн.</p></article>
+        <article><h3>🚎 Транспорт</h3><p>Маршрутки, автобуси й тролейбуси з міського GPS-моніторингу, улюблені маршрути.</p></article>
+        <article><h3>💡 Відключення</h3><p>Графік по чергах обленерго, черга за адресою, планові роботи Газмереж.</p></article>
+        <article><h3>🌤️ Погода й повітря</h3><p>Прогноз і якість повітря з попередженням при забрудненні.</p></article>
+        <article><h3>🔋 Економія</h3><p>Офлайн-режим, режим економії батареї, темна тема, українська та англійська.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap download" id="download">
+      <h2>Завантаження</h2>
+      <div class="dl-card">
+        <div class="dl-head">
+          <div>
+            <div class="ver" id="ver">—</div>
+            <div class="meta" id="dlMeta">Завантаження даних…</div>
+          </div>
+          <a class="btn primary" id="apkLink" href="#" rel="noopener">Завантажити з MEGA</a>
+        </div>
+        <label class="hash-label" for="hash">SHA-256</label>
+        <div class="hash-row">
+          <code id="hash">—</code>
+          <button class="btn ghost" id="copyBtn" type="button">Копіювати</button>
+        </div>
+
+        <div class="verify" id="dropZone">
+          <input type="file" id="fileInput" accept=".apk" hidden>
+          <p><b>Перевірити файл.</b> Перетягніть сюди завантажений APK або
+            <button class="link" id="pickBtn" type="button">оберіть його</button>. Файл не залишає ваш пристрій.</p>
+          <p class="verify-result" id="verifyResult" aria-live="polite"></p>
+        </div>
+
+        <p class="meta prev" id="prevRow" hidden>Попередня версія (для відкату): <a id="prevLink" rel="noopener" target="_blank"></a>
+          <br>SHA-256: <code id="prevHash"></code></p>
+
+        <details class="howto">
+          <summary>Як перевірити в терміналі</summary>
+          <pre><code>sha256sum <span id="fileName">SumyPoruch.apk</span>        # Linux
+shasum -a 256 SumyPoruch.apk   # macOS
+certutil -hashfile SumyPoruch.apk SHA256   # Windows</code></pre>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap note">
+      <p>⚠️ Застосунок <b>не замінює офіційні канали оповіщення</b>. Дані тривог — неофіційний моніторинг.</p>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <span>© <span id="year">2026</span> Суми Поруч</span>
+    <a href="https://github.com/relkin016/sumy_cifrovyi">Вихідний код</a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
